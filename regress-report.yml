@@ -9,8 +9,8 @@ test-cases:
     status: pass
 
   - summary: |
-    Успешный поиск товаров по категориям
-  status: pass
+      Успешный поиск товаров по категориям
+    status: pass
 
   - summary: |
       Проверка фильтрации товаров по цене
